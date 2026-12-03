@@ -20,6 +20,7 @@ from app.services.contract_ship import ContractShipService
 from app.services.return_goods import ReturnGoodsService
 from app.services.performance import PerformanceService
 from app.services.urge import UrgeService
+from app.services.timetable import TimetableService
 
 SERVICES: dict[str, BaseModuleService] = {
     "shipment": ShipmentService(),
@@ -40,6 +41,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "return_goods": ReturnGoodsService(),
     "performance": PerformanceService(),
     "urge": UrgeService(),
+    "timetable": TimetableService(),
 }
 
 
